@@ -1,0 +1,179 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* form css */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 150px;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bolder;
+    color: #1abc9c;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1abc9c;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #000;
+    text-decoration: underline;
+    text-decoration-color: #1abc9c;
+}
+
+body {
+    background: #f2f2f2;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.form-card {
+    width: 400px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.form-header {
+    background: #cfd4d8;
+    padding: 20px 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+
+.form-body {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label span {
+    color: red;
+}
+
+input,
+textarea,
+select {
+    padding: 7px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.form-body .form-group:nth-of-type(5) input {
+    width: 40%;
+}
+
+textarea {
+    height: 70px;
+    resize: none;
+}
+
+select {
+    background: #1abc9c;
+    color: white;
+    border: none;
+}
+
+.license .radio-box {
+    display: flex;
+    gap: 20px;
+}
+
+.attachment-wrapper {
+    display: flex;
+    width: 100%;
+}
+
+.file-name {
+    flex: 1;
+    padding: 7px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 4px 0 0 4px;
+    background: #fff;
+    color: black;
+}
+
+.choose-btn {
+    background: #bfc4c7;
+    color: #fff;
+    padding: 7px 15px;
+    border: 1px solid #ccc;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-size: 14px;
+    position: relative;
+    white-space: nowrap;
+}
+
+.choose-btn input[type="file"] {
+    display: none;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: flex-end;
+    background: #edeff1;
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #1abc9c;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a085;
+}
+
+.preview-box {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    background: #fafafa;
+}
+
+.choose-btn:focus-within+.preview-box {
+    display: flex;
+}
